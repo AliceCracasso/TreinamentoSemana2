@@ -20,6 +20,9 @@
     "url": "https://github.com/AliceCracasso/TreinamentoSemana2/issues"
   },
   "homepage": "https://github.com/AliceCracasso/TreinamentoSemana2#readme",
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
   "devDependencies": {
     "@types/node": "^25.9.2",
     "typescript": "^6.0.3"
